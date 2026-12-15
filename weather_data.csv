@@ -13470,3 +13470,63 @@ fetched_on,zip_code,city,region,date,max_temp_f,min_temp_f,condition
 2026-12-13,02101,Boston,Massachusetts,2026-12-13,46.4,31.4,Partly Cloudy
 2026-12-13,02101,Boston,Massachusetts,2026-12-14,59.9,42.1,Overcast
 2026-12-13,02101,Boston,Massachusetts,2026-12-15,62.1,57.9,Patchy rain nearby
+2026-12-15,90045,Los Angeles,California,2026-12-14,69.2,48.2,Sunny
+2026-12-15,90045,Los Angeles,California,2026-12-15,71.3,52.6,Sunny
+2026-12-15,90045,Los Angeles,California,2026-12-16,72.5,53.2,Cloudy
+2026-12-15,10001,New York,New York,2026-12-14,59.9,45.4,Overcast
+2026-12-15,10001,New York,New York,2026-12-15,61.5,56.4,Fog
+2026-12-15,10001,New York,New York,2026-12-16,56.3,37.7,Patchy rain nearby
+2026-12-15,60601,Chicago,Illinois,2026-12-14,35.9,33.4,Overcast
+2026-12-15,60601,Chicago,Illinois,2026-12-15,33.1,26.1,Partly Cloudy
+2026-12-15,60601,Chicago,Illinois,2026-12-16,31.2,22.2,Sunny
+2026-12-15,98101,Seattle,Washington,2026-12-14,50.9,46.9,Patchy rain nearby
+2026-12-15,98101,Seattle,Washington,2026-12-15,47.7,40.0,Sunny
+2026-12-15,98101,Seattle,Washington,2026-12-16,44.6,35.5,Overcast
+2026-12-15,33101,Miami,Florida,2026-12-14,82.2,74.9,Patchy rain nearby
+2026-12-15,33101,Miami,Florida,2026-12-15,80.2,69.8,Light rain shower
+2026-12-15,33101,Miami,Florida,2026-12-16,70.4,62.8,Cloudy
+2026-12-15,77001,Houston,Texas,2026-12-14,54.1,46.3,Sunny
+2026-12-15,77001,Houston,Texas,2026-12-15,55.6,41.3,Sunny
+2026-12-15,77001,Houston,Texas,2026-12-16,63.4,42.6,Sunny
+2026-12-15,85001,Phoenix,Arizona,2026-12-14,59.0,40.9,Sunny
+2026-12-15,85001,Phoenix,Arizona,2026-12-15,64.2,45.6,Sunny
+2026-12-15,85001,Phoenix,Arizona,2026-12-16,65.9,45.9,Sunny
+2026-12-15,19101,Philadelphia,Pennsylvania,2026-12-14,61.7,45.7,Overcast
+2026-12-15,19101,Philadelphia,Pennsylvania,2026-12-15,63.0,52.0,Patchy rain nearby
+2026-12-15,19101,Philadelphia,Pennsylvania,2026-12-16,51.0,37.5,Patchy rain nearby
+2026-12-15,78201,San Antonio,Texas,2026-12-14,55.1,42.4,Sunny
+2026-12-15,78201,San Antonio,Texas,2026-12-15,58.2,38.1,Sunny
+2026-12-15,78201,San Antonio,Texas,2026-12-16,63.3,38.3,Sunny
+2026-12-15,92101,San Diego,California,2026-12-14,73.1,48.4,Sunny
+2026-12-15,92101,San Diego,California,2026-12-15,74.7,52.3,Sunny
+2026-12-15,92101,San Diego,California,2026-12-16,76.0,52.7,Sunny
+2026-12-15,75201,Dallas,Texas,2026-12-14,49.6,39.4,Cloudy
+2026-12-15,75201,Dallas,Texas,2026-12-15,54.6,37.7,Sunny
+2026-12-15,75201,Dallas,Texas,2026-12-16,61.8,42.2,Sunny
+2026-12-15,95101,San Jose,California,2026-12-14,60.3,41.2,Sunny
+2026-12-15,95101,San Jose,California,2026-12-15,59.4,44.5,Sunny
+2026-12-15,95101,San Jose,California,2026-12-16,57.1,42.3,Partly Cloudy
+2026-12-15,78701,Austin,Texas,2026-12-14,53.4,43.0,Sunny
+2026-12-15,78701,Austin,Texas,2026-12-15,57.1,39.5,Sunny
+2026-12-15,78701,Austin,Texas,2026-12-16,63.2,39.1,Sunny
+2026-12-15,30301,Atlanta,Georgia,2026-12-14,67.4,54.2,Patchy rain nearby
+2026-12-15,30301,Atlanta,Georgia,2026-12-15,58.2,39.4,Overcast
+2026-12-15,30301,Atlanta,Georgia,2026-12-16,45.2,32.5,Sunny
+2026-12-15,28201,Charlotte,North Carolina,2026-12-14,65.9,55.8,Light rain
+2026-12-15,28201,Charlotte,North Carolina,2026-12-15,62.6,42.0,Light drizzle
+2026-12-15,28201,Charlotte,North Carolina,2026-12-16,43.9,34.0,Sunny
+2026-12-15,80201,Denver,Colorado,2026-12-14,33.6,25.5,Sunny
+2026-12-15,80201,Denver,Colorado,2026-12-15,47.6,27.0,Sunny
+2026-12-15,80201,Denver,Colorado,2026-12-16,37.4,27.0,Sunny
+2026-12-15,37201,Nashville,Tennessee,2026-12-14,61.1,38.3,Light rain shower
+2026-12-15,37201,Nashville,Tennessee,2026-12-15,42.6,33.9,Patchy rain nearby
+2026-12-15,37201,Nashville,Tennessee,2026-12-16,43.4,28.3,Sunny
+2026-12-15,97201,Portland,Oregon,2026-12-14,52.1,46.4,Patchy rain nearby
+2026-12-15,97201,Portland,Oregon,2026-12-15,48.7,38.7,Patchy rain nearby
+2026-12-15,97201,Portland,Oregon,2026-12-16,43.4,33.3,Overcast
+2026-12-15,89101,Las Vegas,Nevada,2026-12-14,55.7,35.6,Sunny
+2026-12-15,89101,Las Vegas,Nevada,2026-12-15,56.8,40.2,Sunny
+2026-12-15,89101,Las Vegas,Nevada,2026-12-16,58.8,40.3,Sunny
+2026-12-15,02101,Boston,Massachusetts,2026-12-14,60.2,42.6,Mist
+2026-12-15,02101,Boston,Massachusetts,2026-12-15,61.8,57.2,Patchy rain nearby
+2026-12-15,02101,Boston,Massachusetts,2026-12-16,58.2,35.5,Patchy rain nearby
